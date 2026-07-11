@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fatima cart</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#"><i class="fas fa-shopping-bag me-2"></i>TechStore</a>
+            <div class="d-flex">
+                <span class="badge bg-primary rounded-pill p-2"><i class="fas fa-cart-shopping"></i> My Cart</span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <div class="row g-5">
+
+            <div class="col-lg-8">
+                <h3 class="mb-4 fw-bold">Available Products</h3>
+
+                <div class="row row-cols-1 row-cols-md-3 g-4" id="products-grid">
+
+                    <div class="col">
+                        <div class="product-item p-3 h-100 d-flex flex-column" data-price="80">
+                            <div class="img-container mb-3">
+                                <img src="images/airphone.png" alt="Pro Headphones">
+                            </div>
+                            <h5 class="mb-1">Pro Headphones</h5>
+                            <small class="text-secondary mb-3 d-block">High Fidelity Sound</small>
+                            <span class="fw-bold fs-5 mt-auto text-primary">$80</span>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="product-item p-3 h-100 d-flex flex-column" data-price="200">
+                            <div class="img-container mb-3">
+                                <img src="images/phone.png" alt="Smartphone X">
+                            </div>
+                            <h5>Smartphone X</h5>
+                            <small class="text-secondary mb-3 d-block">Latest 5G Model</small>
+                            <span class="fw-bold fs-5 mt-auto text-primary">$200</span>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="product-item p-3 h-100 d-flex flex-column" data-price="150">
+                            <div class="img-container mb-3">
+                                <img src="images/ipad.png" alt="Ultra Tablet">
+                            </div>
+                            <h5>Ultra Tablet</h5>
+                            <small class="text-secondary mb-3 d-block">With Stylus Pen</small>
+                            <span class="fw-bold fs-5 mt-auto text-primary">$150</span>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="product-item p-3 h-100 d-flex flex-column" data-price="250">
+                            <div class="img-container mb-3">
+                                <img src="images/watch.png" alt="Smart Watch">
+                            </div>
+                            <h5>Smart Watch 7</h5>
+                            <small class="text-secondary mb-3 d-block">Fitness Tracker</small>
+                            <span class="fw-bold fs-5 mt-auto text-primary">$250</span>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="product-item p-3 h-100 d-flex flex-column" data-price="1200">
+                            <div class="img-container mb-3">
+                                <img src="images/laptob.png" alt="Gaming Laptop">
+                            </div>
+                            <h5>Gaming Laptop</h5>
+                            <small class="text-secondary mb-3 d-block">RTX Graphics</small>
+                            <span class="fw-bold fs-5 mt-auto text-primary">$1200</span>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="product-item p-3 h-100 d-flex flex-column" data-price="450">
+                            <div class="img-container mb-3">
+                                <img src="images/gaming.png" alt="4K Monitor">
+                            </div>
+                            <h5>4K Monitor</h5>
+                            <small class="text-secondary mb-3 d-block">Curved Screen</small>
+                            <span class="fw-bold fs-5 mt-auto text-primary">$450</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="cart-box sticky-top" style="top: 100px;">
+                    <h4 class="mb-3"><i class="fas fa-shopping-basket me-2"></i>Your Cart</h4>
+                    <div id="cart" class="text-white-50"></div>
+
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <span>Total Price:</span>
+                        <h3 id="showPrice" class="text-primary fw-bold">0 $</h3>
+                    </div>
+
+                    <button class="btn-checkout" id="checkoutBtn">Checkout Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
